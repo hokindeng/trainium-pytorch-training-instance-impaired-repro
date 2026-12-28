@@ -33,6 +33,7 @@ Instances 12 and 13 logged identical losses through step 431, the last step logg
 | 2.32.6.0 | training | yes | 6 h 20 min | finished; the same instance is number 9 above, later, without the variable |
 | 2.32.6.0 | reproducer, run C | yes | 1 h 47 min, 640 steps | stopped by us; number 8 above is the same instance and boot, right after |
 | 2.32.6.0 | training | yes | 3 h 17 min, 1,000 steps | finished; number 11 above is the same instance and boot, right after |
+| 2.32.27.0 | reproducer, run F, SDK 2.34.1 container | no | about 40 min, 320 steps | the Capacity Block ended |
 | 2.32.27.0 | training, SDK 2.34.1 container | no | 22 min, 149 steps | stopped by us; same instance and boot as number 14 above |
 | 2.32.27.0 | training, SDK 2.34.1 container, other frame size, last 4.6 h in bf16 | yes | about 12 h, 3,690 steps | an automatic operating system update stopped the container; number 14 above is the same instance and boot, about 2 h later |
 
