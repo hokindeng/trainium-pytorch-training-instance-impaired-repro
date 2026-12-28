@@ -1,0 +1,4 @@
+# lines read from outside about once a minute; the full log was lost with the instance
+[rank 0] 08:30:47 fit: step 5 loss 4.54838 video 3.62233 edit 0.00000 rest 3.62233 audio 0.00000 gnorm 20.582 lr 5.00e-07 119.12 s/step | text 9.2604 word 9.2604
+[rank 0] 08:31:24 fit: step 10 loss 3.92283 video 2.99946 edit 0.00000 rest 2.99946 audio 0.00000 gnorm 11.528 lr 1.00e-06 7.32 s/step | text 9.2337 word 9.2337
+[rank 0] 08:32:37 fit: step 20 loss 3.16841 video 2.26052 edit 0.00000 rest 2.26052 audio 0.00000 gnorm 4.380 lr 2.00e-06 7.31 s/step | text 9.0788 word 9.0788

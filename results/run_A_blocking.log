@@ -1,0 +1,9 @@
+[rank 0] 13:31:31 random weights for shard 0/4 (replica 0/16), sizes from model_config.json
+[rank 0] 13:31:33 model on neuron in 8s: 0.774B parameters on this rank (tp=4, dp=16), 4096 examples, trainable=all
+[rank 0] 13:47:52 grad norm 20.502 (host sum of rows 45.85, local 0.8626; device collective 45.85, 0.8626)
+[rank 0] 13:57:30 grad norm 22.837 (host sum of rows 57.81, local 1.107; device collective 57.81, 1.107)
+[rank 0] 13:57:40 grad norm 20.452 (host sum of rows 45.12, local 0.8542; device collective 45.12, 0.8542)
+[rank 0] 13:58:01 fit: step 5 loss 4.54838 video 3.62233 edit 0.00000 rest 3.62233 audio 0.00000 gnorm 20.582 lr 5.00e-07 316.63 s/step | text 9.2604 word 9.2604
+[rank 0] 13:58:51 fit: step 10 loss 3.92283 video 2.99946 edit 0.00000 rest 2.99946 audio 0.00000 gnorm 11.528 lr 1.00e-06 10.06 s/step | text 9.2337 word 9.2337
+[rank 0] 13:59:42 fit: step 15 loss 3.46791 video 2.55121 edit 0.00000 rest 2.55121 audio 0.00000 gnorm 7.823 lr 1.50e-06 10.18 s/step | text 9.1670 word 9.1670
+[rank 0] 14:00:32 fit: step 20 loss 3.16841 video 2.26052 edit 0.00000 rest 2.26052 audio 0.00000 gnorm 4.380 lr 2.00e-06 10.02 s/step | text 9.0788 word 9.0788

@@ -1,0 +1,37 @@
+# Random weights, random data, the shapes and settings of the training run that failed. 64 ranks = tp 4 x dp 16.
+dataset: synthetic
+synthetic_examples: 4096
+dataset_kwargs: {max_chunk: 61}
+h: 15
+w: 26
+model: random
+model_config: model_config.json
+text_head_transpose: true
+tp: 4
+dp: 16
+batch: 1
+dp_collective: flat
+attention_backend: manual
+drain_blocks: 8
+output: text
+voice_history: 0
+speech_slots: 62
+speech_window: 63
+text_per_chunk: 2
+text_window: 12
+text_vocab: 10546
+sigma_mode: list
+edit_weight: 5.0
+text_weight: 0.1
+lr: 1.0e-5
+text_lr_mult: 30.0
+warmup: 100
+grad_clip: 1.0
+gnorm_stop: 0.0
+steps: 100000
+log_every: 5
+save_every: 0
+save_final: false
+resync_every: 0
+dp_check: 0
+out_dir: run

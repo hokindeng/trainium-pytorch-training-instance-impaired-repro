@@ -1,0 +1,83 @@
+# Serial console: the kernel lines of each lost instance
+# seconds after boot; nothing else follows on the console
+
+instance 1
+[ 2210.314524] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 2210.399038] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd02 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 2210.399088] nd2: fw layout read failed (-110), retrying every 10000ms
+[ 2210.512513] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd01 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+
+instance 2
+[ 7335.135522] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 7335.219868] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd00 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 7335.220646] nd0: fw layout read failed (-110), retrying every 10000ms
+
+instance 3
+[ 1803.478117] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 1803.562495] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd13 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 1803.562538] nd13: fw layout read failed (-110), retrying every 10000ms
+[ 1803.562660] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd14 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+
+instance 4
+[ 5093.042882] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 5093.127228] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd02 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 5093.127276] nd2: fw layout read failed (-110), retrying every 10000ms
+[ 5093.198069] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd01 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+
+instance 5
+[ 9905.529821] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 9905.529824] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 9905.614256] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd00 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 9905.614295] nd0: fw layout read failed (-110), retrying every 10000ms
+[ 9905.614386] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd03 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+
+instance 6
+[ 3212.610927] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 3212.695237] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd02 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 3212.695286] nd2: fw layout read failed (-110), retrying every 10000ms
+[ 3212.695316] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd01 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+
+instance 7 (reproducer, run B)
+[ 3921.014946] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 3921.099367] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd01 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 3921.099411] nd1: fw layout read failed (-110), retrying every 10000ms
+[ 3921.099430] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd02 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+
+instance 8 (reproducer, run D)
+[ 9080.981344] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 9081.065773] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd00 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 9081.065827] nd0: fw layout read failed (-110), retrying every 10000ms
+[ 9081.085184] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd03 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+
+instance 9
+[39498.119055] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[39498.204175] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd12 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[39498.204712] nd12: fw layout read failed (-110), retrying every 10000ms
+
+instance 10
+[ 7206.385879] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 7206.470494] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd12 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 7206.470539] nd12: fw layout read failed (-110), retrying every 10000ms
+
+instance 11
+[16438.524393] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[16438.608811] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd02 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[16438.608856] nd2: fw layout read failed (-110), retrying every 10000ms
+
+instance 12
+[12858.741171] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[12858.825548] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd12 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[12858.825597] nd12: fw layout read failed (-110), retrying every 10000ms
+
+instance 13
+[ 7171.031620] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[ 7171.115924] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd02 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[ 7171.115968] nd2: fw layout read failed (-110), retrying every 10000ms
+[ 7171.157961] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd01 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+
+instance 14 (reproducer, run E, driver 2.32.27.0)
+[59561.645162] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[59561.645167] sysfs failed to read power utilization data from FWIO, skipped 0 log messages
+[59561.732529] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd03 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[59561.733095] neuron:ndma_memcpy_wait_for_completion: DMA completion timeout on nd00 for UDMA_ENG_128 q0 tx desc count 2 rx desc count 2
+[59561.733489] nd0: fw layout read failed (-110), retrying every 10000ms

@@ -1,0 +1,41 @@
+[rank 0] 14:01:49 random weights for shard 0/4 (replica 0/16), sizes from model_config.json
+[rank 0] 14:01:51 model on neuron in 8s: 0.774B parameters on this rank (tp=4, dp=16), 4096 examples, trainable=all
+[rank 0] 14:05:11 grad norm 20.502 (host sum of rows 45.85, local 0.8626; device collective 45.85, 0.8626)
+[rank 0] 14:11:21 grad norm 22.837 (host sum of rows 57.81, local 1.107; device collective 57.81, 1.107)
+[rank 0] 14:11:28 grad norm 20.452 (host sum of rows 45.12, local 0.8542; device collective 45.12, 0.8542)
+[rank 0] 14:11:43 fit: step 5 loss 4.54838 video 3.62233 edit 0.00000 rest 3.62233 audio 0.00000 gnorm 20.582 lr 5.00e-07 117.33 s/step | text 9.2604 word 9.2604
+[rank 0] 14:12:19 fit: step 10 loss 3.92283 video 2.99946 edit 0.00000 rest 2.99946 audio 0.00000 gnorm 11.528 lr 1.00e-06 7.16 s/step | text 9.2337 word 9.2337
+[rank 0] 14:12:55 fit: step 15 loss 3.46791 video 2.55121 edit 0.00000 rest 2.55121 audio 0.00000 gnorm 7.823 lr 1.50e-06 7.16 s/step | text 9.1670 word 9.1670
+[rank 0] 14:13:30 fit: step 20 loss 3.16841 video 2.26052 edit 0.00000 rest 2.26052 audio 0.00000 gnorm 4.380 lr 2.00e-06 7.16 s/step | text 9.0788 word 9.0788
+[rank 0] 14:14:06 fit: step 25 loss 2.99981 video 2.10524 edit 0.00000 rest 2.10524 audio 0.00000 gnorm 2.656 lr 2.50e-06 7.18 s/step | text 8.9457 word 8.9457
+[rank 0] 14:14:42 fit: step 30 loss 2.91907 video 2.04431 edit 0.00000 rest 2.04431 audio 0.00000 gnorm 1.959 lr 3.00e-06 7.15 s/step | text 8.7477 word 8.7477
+[rank 0] 14:15:18 fit: step 35 loss 2.89866 video 2.01555 edit 0.00000 rest 2.01555 audio 0.00000 gnorm 1.619 lr 3.50e-06 7.18 s/step | text 8.8310 word 8.8310
+[rank 0] 14:15:54 fit: step 40 loss 2.87899 video 2.00404 edit 0.00000 rest 2.00404 audio 0.00000 gnorm 1.505 lr 4.00e-06 7.17 s/step | text 8.7496 word 8.7496
+[rank 0] 14:16:30 fit: step 45 loss 2.87241 video 1.99198 edit 0.00000 rest 1.99198 audio 0.00000 gnorm 1.483 lr 4.50e-06 7.18 s/step | text 8.8043 word 8.8043
+[rank 0] 14:17:06 fit: step 50 loss 2.85167 video 1.98179 edit 0.00000 rest 1.98179 audio 0.00000 gnorm 1.366 lr 5.00e-06 7.16 s/step | text 8.6987 word 8.6987
+[rank 0] 14:17:42 fit: step 55 loss 2.84758 video 1.97210 edit 0.00000 rest 1.97210 audio 0.00000 gnorm 1.293 lr 5.50e-06 7.19 s/step | text 8.7548 word 8.7548
+[rank 0] 14:18:17 fit: step 60 loss 2.80731 video 1.95905 edit 0.00000 rest 1.95905 audio 0.00000 gnorm 1.376 lr 6.00e-06 7.16 s/step | text 8.4826 word 8.4826
+[rank 0] 14:18:53 fit: step 65 loss 2.78559 video 1.92863 edit 0.00000 rest 1.92863 audio 0.00000 gnorm 1.507 lr 6.50e-06 7.17 s/step | text 8.5696 word 8.5696
+[rank 0] 14:19:29 fit: step 70 loss 2.75855 video 1.90364 edit 0.00000 rest 1.90364 audio 0.00000 gnorm 1.634 lr 7.00e-06 7.20 s/step | text 8.5491 word 8.5491
+[rank 0] 14:20:05 fit: step 75 loss 2.70119 video 1.87397 edit 0.00000 rest 1.87397 audio 0.00000 gnorm 1.979 lr 7.50e-06 7.17 s/step | text 8.2722 word 8.2722
+[rank 0] 14:20:41 fit: step 80 loss 2.64964 video 1.85243 edit 0.00000 rest 1.85243 audio 0.00000 gnorm 2.235 lr 8.00e-06 7.18 s/step | text 7.9721 word 7.9721
+[rank 0] 14:21:17 fit: step 85 loss 2.59948 video 1.82492 edit 0.00000 rest 1.82492 audio 0.00000 gnorm 2.414 lr 8.50e-06 7.19 s/step | text 7.7456 word 7.7456
+[rank 0] 14:21:53 fit: step 90 loss 2.55104 video 1.78812 edit 0.00000 rest 1.78812 audio 0.00000 gnorm 2.474 lr 9.00e-06 7.17 s/step | text 7.6292 word 7.6292
+[rank 0] 14:22:29 fit: step 95 loss 2.51643 video 1.78805 edit 0.00000 rest 1.78805 audio 0.00000 gnorm 2.745 lr 9.50e-06 7.17 s/step | text 7.2838 word 7.2838
+[rank 0] 14:23:05 fit: step 100 loss 2.48017 video 1.73923 edit 0.00000 rest 1.73923 audio 0.00000 gnorm 3.323 lr 1.00e-05 7.19 s/step | text 7.4094 word 7.4094
+[rank 0] 14:23:40 fit: step 105 loss 2.41214 video 1.72174 edit 0.00000 rest 1.72174 audio 0.00000 gnorm 3.559 lr 1.00e-05 7.17 s/step | text 6.9040 word 6.9040
+[rank 0] 14:24:16 fit: step 110 loss 2.41058 video 1.71848 edit 0.00000 rest 1.71848 audio 0.00000 gnorm 3.598 lr 1.00e-05 7.18 s/step | text 6.9210 word 6.9210
+[rank 0] 14:24:52 fit: step 115 loss 2.36925 video 1.70881 edit 0.00000 rest 1.70881 audio 0.00000 gnorm 3.233 lr 1.00e-05 7.17 s/step | text 6.6044 word 6.6044
+[rank 0] 14:25:28 fit: step 120 loss 2.30379 video 1.63525 edit 0.00000 rest 1.63525 audio 0.00000 gnorm 3.492 lr 1.00e-05 7.18 s/step | text 6.6855 word 6.6855
+[rank 0] 14:26:04 fit: step 125 loss 2.23848 video 1.63747 edit 0.00000 rest 1.63747 audio 0.00000 gnorm 3.487 lr 1.00e-05 7.18 s/step | text 6.0101 word 6.0101
+[rank 0] 14:26:40 fit: step 130 loss 2.24857 video 1.65469 edit 0.00000 rest 1.65469 audio 0.00000 gnorm 3.398 lr 1.00e-05 7.18 s/step | text 5.9388 word 5.9388
+[rank 0] 14:27:16 fit: step 135 loss 2.19197 video 1.64815 edit 0.00000 rest 1.64815 audio 0.00000 gnorm 3.745 lr 1.00e-05 7.18 s/step | text 5.4381 word 5.4381
+[rank 0] 14:27:52 fit: step 140 loss 2.21925 video 1.68102 edit 0.00000 rest 1.68102 audio 0.00000 gnorm 3.915 lr 1.00e-05 7.17 s/step | text 5.3824 word 5.3824
+[rank 0] 14:28:28 fit: step 145 loss 2.09143 video 1.59765 edit 0.00000 rest 1.59765 audio 0.00000 gnorm 3.226 lr 1.00e-05 7.19 s/step | text 4.9378 word 4.9378
+[rank 0] 14:29:03 fit: step 150 loss 2.04486 video 1.56121 edit 0.00000 rest 1.56121 audio 0.00000 gnorm 3.279 lr 1.00e-05 7.18 s/step | text 4.8365 word 4.8365
+[rank 0] 14:29:39 fit: step 155 loss 1.96353 video 1.53915 edit 0.00000 rest 1.53915 audio 0.00000 gnorm 4.157 lr 1.00e-05 7.18 s/step | text 4.2438 word 4.2438
+[rank 0] 14:30:15 fit: step 160 loss 2.01835 video 1.55386 edit 0.00000 rest 1.55386 audio 0.00000 gnorm 3.773 lr 1.00e-05 7.18 s/step | text 4.6449 word 4.6449
+[rank 0] 14:30:51 fit: step 165 loss 1.96220 video 1.53974 edit 0.00000 rest 1.53974 audio 0.00000 gnorm 3.636 lr 1.00e-05 7.17 s/step | text 4.2246 word 4.2246
+[rank 0] 14:31:27 fit: step 170 loss 1.96766 video 1.56894 edit 0.00000 rest 1.56894 audio 0.00000 gnorm 3.324 lr 1.00e-05 7.20 s/step | text 3.9872 word 3.9872
+[rank 0] 14:32:03 fit: step 175 loss 1.88233 video 1.49491 edit 0.00000 rest 1.49491 audio 0.00000 gnorm 3.616 lr 1.00e-05 7.17 s/step | text 3.8742 word 3.8742
+[rank 0] 14:32:39 fit: step 180 loss 1.87965 video 1.51102 edit 0.00000 rest 1.51102 audio 0.00000 gnorm 3.667 lr 1.00e-05 7.19 s/step | text 3.6863 word 3.6863
